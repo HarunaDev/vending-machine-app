@@ -79,7 +79,7 @@ const Navbar = () => {
       <div>
         <Link href="#home" className="flex items-center gap-2">
           {/* <Image src="/images/logo.png" alt='logo' width={18} height={18}/> */}
-          <p>Cream dela</p>
+          <p>Web3</p>
         </Link>
 
         <ul>
